@@ -25,7 +25,7 @@
             <div class="navbar-collapse collapse">
                 <ul class="nav navbar-nav">
                     <li><a href="/">Home</a></li>
-                    <li><a href="gqc3k/AIPO/wiki/Home">API</a></li>
+                    <li><a href="https://github.com/gqc3k/AIPO/wiki">API</a></li>
                 </ul>
             </div>
         </div>
